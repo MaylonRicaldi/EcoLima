@@ -2,7 +2,7 @@
 
 # Reporte Final de Lecciones Aprendidas (Final Lessons Learned Report)
 
-**Proyecto:** EcoLima – EcoLogística Lima (Optimizador de Rutas Sostenibles para DistriRápido S.A.C.)  |  **Fecha de Reunión de Cierre:** 15 de noviembre de 2026  |  **Versión:** 1.0.0
+**Proyecto:** EcoLima – EcoLogística Lima (Optimizador de Rutas Sostenibles para DistriRápido S.A.C.)  |  **Fecha de Reunión de Cierre:** 03 de diciembre de 2026  |  **Versión:** 1.0.0
 
 ---
 
