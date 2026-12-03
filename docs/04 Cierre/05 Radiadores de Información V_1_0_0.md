@@ -91,11 +91,11 @@ El mood chart registra el estado de ánimo de cada integrante al cierre de cada 
 
 | Sprint | Integrante | Ánimo (1–5) | Motivo principal |
 |---|---|---|---|
-| Sprint 1-2-3-4 | Integrante 1 | | 5 |
-| Sprint 1-2-3-4 | Integrante 2 | | 5 |
-| Sprint 1-2-3-4 | Integrante 3 | | 5 |
-| Sprint 1-2-3-4 | Integrante 4 | | 5 |
-| Sprint 1-2-3-4 | Integrante 5 | | 5 |
+| Sprint 1-2-3-4 | Integrante 1 | 5 | Conforme |
+| Sprint 1-2-3-4 | Integrante 2 | 5 | Conforme |
+| Sprint 1-2-3-4 | Integrante 3 | 5 | Conforme |
+| Sprint 1-2-3-4 | Integrante 4 | 5 | Conforme |
+| Sprint 1-2-3-4 | Integrante 5 | 5 | Conforme |
 
 **Gráfico:** Línea por integrante y un punto por sprint. Se genera con las respuestas del instrumento anterior.
 
