@@ -63,6 +63,8 @@
 
 Escala: 1 = muy bajo, 5 = muy alto.
 
+<img width="795" height="466" alt="image" src="https://github.com/user-attachments/assets/92ee19ae-0241-4200-9bec-a2b3d3a6e846" />
+
 **Interpretación del clima laboral:** el equipo reporta un estado de ánimo bueno (4 de 5) en todos los sprints, sin variaciones entre integrantes.
 
 ---
