@@ -58,7 +58,7 @@ La diferencia evidencia que el conjunto funcional gestionado en Jira al cierre e
 - **Análisis inicial de SonarQube:** el documento de calidad registra Quality Gate **Passed**, 49 incidencias de fiabilidad, 3 de mantenibilidad, 1 incidencia de seguridad, 0.5 % de duplicación y 0 % de cobertura.
 - **Remediación posterior:** el documento de calidad identifica expresamente el resultado posterior como una **simulación académica**. Se informa que las incidencias iniciales fueron atendidas y que el Quality Gate se mantuvo aprobado; también se indican 2 Security Hotspots pendientes y ausencia de un valor posterior de cobertura. Este escenario no se presenta como una segunda medición verificable.
 
-## 2. Información de Cronograma
+## 2. Cronograma
 
 ### Actividades/Hitos planificados pero no completados
 
@@ -104,11 +104,11 @@ A partir de las causas consignadas en la Retrospectiva y el Registro de Impedime
 
 Como observación de supervisión, las capturas de Jira muestran algunas historias finalizadas sin persona asignada (ECO-4, ECO-5 y ECO-6). Aunque su estado figura como FINALIZADO, se recomienda completar o verificar la asignación histórica de responsables para mantener la trazabilidad del trabajo realizado.
 
-## 3. Información de Costos
+## 3. Costos
 
 ### Fondos ejecutados en este periodo
 
-El documento **04 Presupuesto del proyecto V_1_0_0** establece un subtotal presupuestado de **USD 14,237.00**. Este importe se mantiene como cifra base de referencia del proyecto y corresponde a la suma de recursos humanos, licenciamiento e infraestructura. La reserva de contingencia se registra por separado.
+El documento **04 Presupuesto del proyecto V_1_0_0** establece un subtotal presupuestado de **USD 14,237.00**. Este importe se mantiene como cifra base de referencia del proyecto y corresponde a la suma de recursos humanos, licenciamiento e infraestructura.
 
 | Categoría | Presupuesto base |
 |---|---:|
@@ -177,5 +177,9 @@ En las evidencias de Jira compartidas para el cierre no se observa un registro d
 ### Comentarios relevantes
 
 La revisión de Jira ayuda de manera explícita el estado final de las siete épicas y once historias de usuario: todas aparecen como **FINALIZADO**, con resolución **Listo**.
+
+Mantener la documentación actualizada durante todas las etapas del proyecto facilita el seguimiento de las decisiones, permite conservar la trazabilidad de los cambios y proporciona una base para evaluar los resultados obtenidos al finalizar el trabajo.
+
+La experiencia adquirida durante el desarrollo del proyecto permite identificar aspectos que pueden fortalecerse en futuras iniciativas, especialmente en la planificación, la comunicación entre los integrantes y el seguimiento oportuno de las actividades.
 
 **Versión del documento:** 1.0.0
