@@ -384,9 +384,9 @@ Documentación inicial, visión, alcance, interesados, requisitos y arquitectura
 - [07. Requisitos no funcionales V_1_0_0](docs/01%20Inicio/07.%20Requisitos%20no%20funcionales%20V_1_0_0.md)
 - [08. Usuarios V_1_0_0](docs/01%20Inicio/08.%20Usuarios%20V_1_0_0.md)
 - [09. Reglas de negocio V_1_0_0](docs/01%20Inicio/09.%20Reglas%20de%20negocio%20V_1_0_0.md)
-- [10. Stack tecnológico V_1_0_0](docs/01%20Inicio/10.%20Stack%20tecnol%C3%B3gico%20V_1_0_0.md)
+- [10. Stack tecnológico V_1_0_1](docs/01%20Inicio/10.%20Stack%20tecnol%C3%B3gico%20V_1_0_1.md)
 - [11. Base de datos V_1_0_0](docs/01%20Inicio/11.%20Base%20de%20datos%20V_1_0_0.md)
-- [12. Modelo C4 V_1_0_0](docs/01%20Inicio/12.%20Modelo%20C4%20V_1_0_0.md)
+- [12. Modelo C4 V_1_0_1](docs/01%20Inicio/12.%20Modelo%20C4%20V_1_0_1.md)
 - [13. Restricciones V_1_0_0](docs/01%20Inicio/13.%20Restricciones%20V_1_0_0.md)
 
 ### Fase 02: Planificación
