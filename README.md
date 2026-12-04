@@ -178,23 +178,25 @@ La configuración efectiva de estas tecnologías debe comprobarse en los archivo
 
 ## 7. Diseño de la base de datos
 
-La base de datos de EcoLima utiliza PostgreSQL 16.4 con PostGIS para administrar información relacional y geográfica.
+La base de datos de EcoLima se encuentra alojada en **Neon**, una plataforma de base de datos en la nube compatible con PostgreSQL. Esta solución permite almacenar y administrar la información relacional y geográfica del sistema sin necesidad de mantener una instancia local mediante Docker.
 
-El modelo de datos compartido contiene **20 tablas principales**, organizadas de acuerdo con las áreas funcionales del sistema.
+El modelo de datos está conformado por **21 tablas principales**, organizadas de acuerdo con las áreas funcionales del sistema, permitiendo gestionar información de clientes, conductores, vehículos, pedidos, rutas y demás procesos relacionados con la operación logística.
 
 ### 7.1. Extensiones utilizadas
 
-El dump de la base de datos contempla las siguientes extensiones:
+La base de datos contempla las siguientes extensiones para complementar sus funcionalidades:
 
-| Extensión | Finalidad |
-|---|---|
-| fuzzystrmatch | Funciones de comparación y coincidencia aproximada de cadenas. |
-| pgcrypto | Funciones criptográficas. |
-| postgis | Administración y procesamiento de información geográfica. |
-| postgis_tiger_geocoder | Funcionalidades de geocodificación TIGER. |
-| postgis_topology | Administración de datos geográficos topológicos. |
+| **Extensión**          | **Finalidad**                                                  |
+|------------------------|----------------------------------------------------------------|
+| fuzzystrmatch          | Funciones de comparación y coincidencia aproximada de cadenas. |
+| pgcrypto               | Funciones criptográficas para el tratamiento de datos.         |
+| postgis                | Administración y procesamiento de información geográfica.      |
+| postgis_tiger_geocoder | Funcionalidades de geocodificación TIGER.                       |
+| postgis_topology       | Administración de datos geográficos topológicos.               |
 
-También se contemplan los esquemas `tiger`, `tiger_data` y `topology`, relacionados con las funcionalidades adicionales de PostGIS.
+Asimismo, se contemplan los esquemas `tiger`, `tiger_data` y `topology`, relacionados con las funcionalidades adicionales de PostGIS.
+
+La base de datos se encuentra alojada en Neon y es consumida por el backend de EcoLima mediante una conexión configurada a través de variables de entorno, permitiendo separar la infraestructura de almacenamiento de los componentes de la aplicación.
 
 ### 7.2. Tablas principales
 
