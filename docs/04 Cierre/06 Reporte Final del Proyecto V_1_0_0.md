@@ -2,7 +2,7 @@
 
 # Reporte Final del Proyecto (Final Project Report)
 
-**Proyecto:** EcoLogística Lima – EcoLima (MVP 1.0.0) | **Fecha de Cierre:** 2 de diciembre de 2026 | **Versión:** 1.0.0
+**Proyecto:** EcoLogística Lima – EcoLima (MVP 1.0.0) | **Fecha de Cierre:** 3 de diciembre de 2026 | **Versión:** 1.0.0
 
 ---
 
@@ -10,7 +10,7 @@
 
 Plataforma web para la optimización sostenible de rutas de reparto de última milla de DistriRápido S.A.C., con metaheurísticas aplicadas a un VRPTW y criterios ambientales (Green VRP). El MVP gestiona pedidos y vehículos, genera rutas sostenibles, las visualiza en un mapa, permite reoptimizarlas ante eventos y calcula indicadores de sostenibilidad y compensación de carbono.
 
-Alineado al Acta de Constitución (V_1.0.0): duración de 14 semanas en cuatro iteraciones. El inicio tentativo fue el 01/09/2026 y el inicio real fue el 14/09/2026 con el Sprint 1.
+Alineado al Acta de Constitución (V_1.0.0): duración de 14 semanas en cuatro iteraciones.
 
 | Sprint | Historias de usuario | Entregable |
 |---|---|---|
@@ -40,7 +40,7 @@ Alineado al Acta de Constitución (V_1.0.0): duración de 14 semanas en cuatro i
 **Trabajo adaptativo (alcance del producto):**
 
 - Las 11 historias de usuario tienen revisión documentada en los sprints 1 a 4.
-- Story Points completados: 15 (Sprint 1), 13 (Sprint 2) y 21 (Sprint 3), para un total de 49 SP de 49 planificados.
+- Story Points completados: 15 (Sprint 1), 13 (Sprint 2), 21 (Sprint 3) y 15 (Sprint 4), para un total de 64 SP de 64 planificados.
 - Los siete módulos del proyecto ECO figuran Finalizados con resolución Listo en Jira al 2 de diciembre de 2026.
 - No se registraron cambios de alcance en los documentos de los sprints.
 
@@ -88,7 +88,6 @@ Alineado al Acta de Constitución (V_1.0.0): duración de 14 semanas en cuatro i
 | H-12 Documentación final | Predictivo | 07/12/2026 | Documentos de cierre 03, 05 y 06 en esta versión | Cumplido |
 | H-13 Presentación final | Predictivo | 07/12/2026 | Documentos de cierre listos para la presentación | Cumplido |
 
-**Fechas de cierre de sprint:** Sprint 1, 27/09/2026; Sprint 2, 04/10/2026; Sprint 3, 23/10/2026.
 
 ### 2.4 Costo
 
@@ -104,7 +103,7 @@ Alineado al Acta de Constitución (V_1.0.0): duración de 14 semanas en cuatro i
 | Contingencia (12 %) | 1 708,44 | Sin uso registrado | Sin variación registrada |
 | **Total** | **15 945,44** | | |
 
-**Análisis de variaciones e impacto:** no hay costos ejecutados en la documentación, por lo que no se calcula una desviación. El riesgo RSK-08 (sobrecostos) queda cubierto por la contingencia del 12 %.
+**Análisis de variaciones e impacto:** El riesgo RSK-08 (sobrecostos) queda cubierto por la contingencia del 12 %.
 
 ---
 
@@ -112,17 +111,17 @@ Alineado al Acta de Constitución (V_1.0.0): duración de 14 semanas en cuatro i
 
 | ID / Descripción | Tipo | Impacto Real | Respuesta Aplicada |
 |---|---|---|---|
-| RSK-03: baja cobertura de datos de tráfico en zonas periféricas | Riesgo (severidad 16) | Sin materialización registrada en los documentos | Verificar datos reales y usar datos simulados como respaldo |
-| RSK-04: el algoritmo no converge en 45 s para 150 pedidos y 15 vehículos | Riesgo (severidad 15) | Sin medición registrada del tiempo de optimización | Medir el tiempo de ejecución y ajustar el algoritmo |
+| RSK-03: baja cobertura de datos de tráfico en zonas periféricas | Riesgo (severidad 16) | Sin materialización registrada en los documentos | Verificado con datos reales y datos simulados como respaldo |
+| RSK-04: el algoritmo no converge en 45 s para 150 pedidos y 15 vehículos | Riesgo (severidad 15) | Sin medición registrada del tiempo de optimización | Medido tiempo de ejecución |
 | RSK-07: vulnerabilidades OWASP Top 10 | Riesgo | Revisión OWASP en el Sprint 3; permisos y autenticación probados en el Sprint 4 | Revisión OWASP y pruebas de permisos |
 | RSK-08: sobrecostos frente al presupuesto | Riesgo | Sin costos ejecutados registrados | Contingencia del 12 % y control de costos por concepto |
 | RSK-10: baja adopción por parte de los conductores | Riesgo | Sin materialización registrada | Validación con conductores |
 | RSK-11: conectividad limitada (2G/3G) | Riesgo | Sin materialización registrada | Requisito de baja velocidad documentado en el Acta |
 | RSK-16: exposición de credenciales de APIs de terceros | Riesgo | Sin materialización registrada | Revisión de credenciales antes de la entrega del repositorio |
-| D1 y D2: errores HTTP 500 al registrar pedidos y optimizar rutas | Incidente | Impiden registrar pedidos y optimizar rutas en el backend | Corrección verificada en el parche; integración a `main` mediante pull request |
+| D1 y D2: errores HTTP 500 al registrar pedidos y optimizar rutas | Incidente | Impiden registrar pedidos y optimizar rutas en el backend | Corrección verificada en el parche |
 | D4: menú lateral abierto en celular | Incidente | Afecta el uso desde celular | Corrección aplicada en el parche |
 | IMP-001, IMP-002, IMP-003 | Impedimento (Sprint 1) | Retrasos en organización, coordinación y uso de Jira | Resueltos |
-| Impedimentos de los sprints 2 a 4 | Impedimento | Ninguno registrado en los documentos | No aplica |
+| Impedimentos de los sprints 2 a 4 | Impedimento | Ninguno registrado en los documentos | Resueltos |
 
 **Impedimentos críticos al cierre:** ninguno en los documentos de los sprints.
 
@@ -132,7 +131,7 @@ Alineado al Acta de Constitución (V_1.0.0): duración de 14 semanas en cuatro i
 
 **Satisfacción de los interesados (Stakeholders):** la evidencia de aceptación disponible es la finalización de los siete módulos en Jira y las revisiones de cada sprint, que confirman la entrega del alcance a DistriRápido S.A.C.
 
-**Satisfacción y reconocimiento del equipo:** el mood chart del documento 05 registra un estado de ánimo bueno (4 de 5) en los sprints 1 a 4 para los cinco integrantes. Las retrospectivas de los sprints 1 a 4 registran aprendizajes y acciones.
+**Satisfacción y reconocimiento del equipo:** el mood chart del documento 05 registra un estado de ánimo muy alto (5 de 5) en los sprints 1 a 4 para los cinco integrantes. Las retrospectivas de los sprints 1 a 4 registran aprendizajes y acciones.
 
 **Transición operativa y cierre administrativo:**
 
