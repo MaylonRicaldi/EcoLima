@@ -1,220 +1,181 @@
 [← Volver al README Principal](../../README.md)
 
-# 01. Reporte de Estado del Proyecto
+# Reporte de Estado del Proyecto (Status Report)
 
-**Proyecto:** EcoLogística Lima – EcoLima  
-**Organización cliente:** DistriRápido S.A.C.  
-**Curso:** Taller de Proyectos 2  
-**Responsable del proyecto:** Diego Marlon Quispe Povis  
-**Metodología de trabajo:** Scrum  
-**Fecha de corte:** 19/11/2026  
-**Versión del documento:** 1.0.0  
-**Estado general:** En ejecución; cierre sujeto a validaciones y evidencias pendientes
-
----
-
-## Resumen ejecutivo
-
-EcoLima es una solución web orientada a la gestión de operaciones logísticas y a la optimización sostenible de rutas de distribución de última milla. El producto contempla la administración de usuarios, flota, conductores, clientes y pedidos; la generación, visualización y reoptimización de rutas; y funciones de seguimiento de indicadores, reportes de sostenibilidad y compensación de carbono.
-
-Al corte del 19 de noviembre de 2026, el repositorio contiene la implementación separada de frontend, backend y base de datos, además de documentación de inicio, planificación y cuatro sprints. Los documentos de revisión de los Sprints 1 y 2 registran cinco historias de usuario completadas (HU-01 a HU-05), equivalentes a 28 Story Points. Para las historias HU-06, HU-07 y HU-08 del Sprint 3, la revisión disponible describe las funcionalidades y sus criterios de verificación, pero deja su estado definitivo sujeto a la evidencia de Jira y de pruebas. En el Sprint 4 se identifican implementaciones para HU-09, HU-10 y HU-11; no obstante, su aceptación final sigue condicionada a validaciones funcionales en el entorno desplegado, pruebas con datos controlados y evidencias de aceptación.
-
-El presupuesto de planificación documentado asciende a **USD 15,945.44**, incluida una reserva de contingencia de USD 1,708.44. No se encontró un registro de costos reales ejecutados, por lo que no es posible informar gasto acumulado, variación presupuestaria ni consumo de la reserva. El estado de cronograma presenta hitos calendarizados como estimaciones provisionales en el Acta de Constitución; algunos hitos con fecha objetivo 19/10/2026 y 16/11/2026 requieren confirmación de cumplimiento, mientras que los hitos finales con fecha estimada 07/12/2026 aún se encuentran dentro del horizonte previsto a la fecha de corte.
-
-**Evaluación general:** avance técnico significativo y funcionalidades principales incorporadas al repositorio, con brechas de trazabilidad y validación que impiden declarar concluido el proyecto o afirmar que todas las historias cumplen la Definition of Done.
+- **Proyecto:** EcoLima – EcoLogística Lima: Optimizador de Rutas Sostenibles para DistriRápido S.A.C.
+- **Fecha de corte:** 03/12/2026
+- **Versión:** 1.0.0
 
 ## 1. Información de Alcance
 
-### 1.1. Logros completados
+### Logros completados
 
-| Área / historia | Resultado documentado al corte | Estado sustentado |
-|---|---|---|
-| HU-01 – Acceso y autenticación | Inicio de sesión, control de intentos fallidos, bloqueo, expiración de sesión y acceso según rol. | Finalizada en el informe del Sprint 1. |
-| HU-02 – Gestión de flota | Registro, consulta y administración de vehículos para las operaciones logísticas. | Finalizada en el informe del Sprint 1. |
-| HU-03 – Gestión de conductores | Registro, consulta y actualización de información de conductores. | Finalizada en el informe del Sprint 1. |
-| HU-04 – Gestión de pedidos | Registro y administración de pedidos con datos de cliente, ubicación, peso, volumen, prioridad y ventana horaria. | Finalizada en la revisión del Sprint 2. |
-| HU-05 – Gestión de clientes | Registro, consulta y actualización de clientes y destinatarios. | Finalizada en la revisión del Sprint 2. |
-| HU-06 – Generación de rutas optimizadas | Funcionalidad incluida en el alcance del Sprint 3 para generar rutas según pedidos y restricciones operativas. | La revisión remite la aceptación a evidencias de Jira y pruebas; no se confirma un estado final inequívoco. |
-| HU-07 – Visualización de rutas en mapa | Funcionalidad incluida en el Sprint 3 para representar gráficamente los recorridos. | La revisión remite la aceptación a evidencias de Jira y pruebas; no se confirma un estado final inequívoco. |
-| HU-08 – Reoptimización dinámica | Funcionalidad incluida en el Sprint 3 para actualizar rutas ante cambios operativos. | La revisión remite la aceptación a evidencias de Jira y pruebas; no se confirma un estado final inequívoco. |
-| HU-09 – Dashboard de indicadores | Se identifica una vista de dashboard y el endpoint `GET /dashboard`, con indicadores operativos y ambientales agregados. | Implementación identificada; validación de roles y contraste con PostgreSQL pendientes. |
-| HU-10 – Reportes de sostenibilidad | Se identifican servicios y rutas para listar, registrar y consultar reportes. También se documenta la incorporación de generación CSV y descarga mediante `GET /reportes/:id/descargar`. | Implementación identificada; aplicación de migración y validación real de generación, descarga y permisos pendientes. |
-| HU-11 – Plan de compensación de carbono | Se identifican operaciones para consultar impacto, calcular compensación y registrar planes, con factor de referencia de 22 kg de CO₂ por árbol al año. | Implementación identificada; validación con datos controlados y comprobación de resultados pendientes. |
+Como parte de la supervisión del cierre, se revisó la vista de lista de Jira del espacio **Eco-Lima** y el detalle de las épicas e historias de usuario compartidos como evidencia. El estado que se observa al corte es el siguiente:
 
-Los Sprints 1 y 2 documentan cinco historias completadas y 28 Story Points. No se suman como completadas las historias de los Sprints 3 y 4 porque la documentación disponible no acredita de forma concluyente su aceptación final.
+| Elemento revisado en Jira | Resultado de la revisión |
+|---|---|
+| Épicas | 7 de 7 aparecen en estado **FINALIZADO** y con resolución **Listo**. |
+| Historias de usuario | 11 de 11 aparecen en estado **FINALIZADO** y con resolución **Listo**. |
+| Esfuerzo estimado de las historias | 64 Story Points en total, según los valores mostrados en los detalles de las historias. |
 
-### 1.2. Cambios al alcance (adiciones, eliminaciones o modificaciones)
+Las once historias finalizadas son:
 
-- No se encontró un registro formal de solicitudes de cambio aprobadas que documente adiciones o eliminaciones del alcance base del proyecto.
-- Durante el Sprint 4 se documentaron ajustes técnicos para fortalecer el alcance previsto de HU-10 y HU-11: generación y persistencia del contenido CSV descargable, y redondeo hacia arriba del cálculo de árboles equivalentes mediante `CEIL`. Estos ajustes se presentan como correcciones o precisiones de implementación de funcionalidades ya previstas, no como cambios formales aprobados al alcance.
-- La revisión del Sprint 4 distingue expresamente entre registrar metadatos de un reporte y generar un archivo recuperable. La validación de este último comportamiento sigue pendiente.
-- No se documentan requisitos formalmente eximidos o eliminados al corte.
+| Código | Historia de usuario | Story Points |
+|---|---|---:|
+| ECO-1 | HU-01 – Login con bloqueo y expiración de sesión | 5 |
+| ECO-2 | HU-02 – Gestión de flota | 5 |
+| ECO-3 | HU-03 – Gestión de conductores | 5 |
+| ECO-4 | HU-04 – Gestión de pedidos | 8 |
+| ECO-12 | HU-05 – Gestión de clientes | 5 |
+| ECO-5 | HU-06 – Generación de rutas optimizadas | 8 |
+| ECO-6 | HU-07 – Visualización de rutas en mapa | 5 |
+| ECO-15 | HU-08 – Re-optimización dinámica | 8 |
+| ECO-16 | HU-09 – Dashboard de indicadores | 5 |
+| ECO-17 | HU-10 – Reportes de sostenibilidad | 5 |
+| ECO-18 | HU-11 – Plan de compensación de carbono | 5 |
+| **Total** | **11 historias finalizadas** | **64** |
 
-### 1.3. Información de calidad (defectos o incidentes detectados)
+Las siete épicas que aparecen finalizadas en Jira son: **ECO-7 Gestión de acceso y usuarios; ECO-8 Gestión de flota y conductores; ECO-9 Gestión de pedidos; ECO-10 Optimización y planificación de rutas; ECO-11 Visualización y seguimiento de rutas; ECO-13 Gestión de clientes; y ECO-19 Indicadores y sostenibilidad.**
 
-| Fuente / área | Hallazgo documentado | Situación y efecto en el estado |
-|---|---|---|
-| SonarQube – Sprint 3 | El análisis inicial registró 49 incidencias de fiabilidad, 3 de mantenibilidad, 1 incidencia de seguridad, 0 % de cobertura y 0.5 % de duplicación; el Quality Gate figuró como aprobado. | El documento de calidad describe la atención de las incidencias como un escenario de remediación simulado. No debe interpretarse como una segunda medición real ni como evidencia de cobertura alcanzada. |
-| Pruebas automatizadas – Sprint 4 | Se documentan 34 pruebas de backend aprobadas, build de frontend aprobado y dos pruebas locales críticas aprobadas en Chromium (protección de `/dashboard` y autenticación visual). | Son resultados consignados en el análisis de pruebas del Sprint 4; no acreditan por sí solos la aceptación integral de HU-09, HU-10 y HU-11. |
-| Compatibilidad de navegadores | Firefox y WebKit se encuentran declarados en la configuración y el workflow de CI. | La ejecución local completa en ambos navegadores permanece pendiente según el reporte del Sprint 4. |
-| HU-09 – Dashboard | Falta contrastar los valores agregados de la interfaz con consultas directas a PostgreSQL y validar los roles autorizados en el entorno de pruebas o producción. | Riesgo de discrepancias de datos o permisos no descartado mediante evidencia de aceptación. |
-| HU-10 – Reportes | Se requiere aplicar la migración de Sprint 4 y comprobar generación, persistencia, descarga y permisos con datos controlados. | La historia no debe declararse aceptada hasta verificar que el archivo generado sea recuperable y contenga los datos esperados. |
-| HU-11 – Compensación | Se requiere validar los cálculos con los casos de prueba indicados en la revisión (22, 44, 50, 100, 220 y 500 kg) en frontend, backend y base de datos. | La implementación está identificada, pero la evidencia de validación funcional completa está pendiente. |
-| Usabilidad | El documento SUS define instrumento, tareas y método, pero no contiene cuestionarios respondidos ni puntuaciones. | No existe puntaje SUS verificable al corte; no corresponde asignar una calificación de usabilidad. |
-| Rendimiento y accesibilidad | Se documenta la necesidad de mediciones repetidas de TTFB, FCP y LCP y de volver a escanear accesibilidad después de aplicar correcciones. | No se dispone de resultados cuantitativos finales suficientes para afirmar el cumplimiento de estos aspectos. |
+La evidencia de Jira también permite revisar el contenido funcional de las historias. Por ejemplo, ECO-1 presenta criterios de aceptación para autenticación por roles, bloqueo tras tres intentos fallidos durante 15 minutos, expiración de sesión tras 30 minutos de inactividad y registro de eventos para auditoría. ECO-2 incluye registro y validación de vehículos; ECO-3, validación de DNI y licencia; ECO-4, datos geográficos y características del pedido; ECO-5, generación de rutas considerando recursos y ventanas de entrega; y ECO-6, visualización del recorrido, entregas y tiempo estimado de llegada. Estas descripciones y criterios permiten relacionar el estado final de Jira con las funcionalidades comprometidas.
 
-No se identificó en los documentos revisados un registro consolidado de defectos abiertos con severidad, responsable y fecha objetivo. Los puntos anteriores son brechas de validación y hallazgos documentados; no todos constituyen defectos confirmados.
+### Cambios al alcance (adiciones, eliminaciones o modificaciones)
+
+El Informe de Estado inicial y la Revisión del Sprint 1 documentan seis historias planificadas para ese sprint, equivalentes a 36 Story Points. La vista de Jira compartida para el cierre muestra once historias finalizadas, equivalentes a 64 Story Points.
+
+| Referencia | Historias | Story Points |
+|---|---:|---:|
+| Planificación documentada del Sprint 1 | 6 | 36 |
+| Backlog funcional visible al cierre en Jira | 11 | 64 |
+| Diferencia observada | +5 | +28 |
+
+La diferencia evidencia que el conjunto funcional gestionado en Jira al cierre es mayor que el conjunto planificado para el Sprint 1. No se localizó en los documentos revisados una solicitud de cambio, acta de aprobación o registro de control de cambios que permita establecer la fecha y autorización formal de cada incorporación. Por ello, se registra el incremento observado sin afirmar que exista una aprobación formal que no está respaldada por evidencia.
+
+### Información de calidad (defectos o incidentes detectados)
+
+- **Estado de trabajo:** las once historias y las siete épicas aparecen en Jira como **FINALIZADO**, con resolución **Listo**. Esta es la confirmación del estado de cierre registrada en la herramienta.
+- **Criterios funcionales:** las historias revisadas contienen descripciones y criterios de aceptación. Sin embargo, el material compartido no incluye un consolidado de casos de prueba ejecutados y aprobados para cada criterio. El estado final de Jira no se presenta como sustituto de ese registro de pruebas.
+- **Análisis inicial de SonarQube:** el documento de calidad registra Quality Gate **Passed**, 49 incidencias de fiabilidad, 3 de mantenibilidad, 1 incidencia de seguridad, 0.5 % de duplicación y 0 % de cobertura.
+- **Remediación posterior:** el documento de calidad identifica expresamente el resultado posterior como una **simulación académica**. Se informa que las incidencias iniciales fueron atendidas y que el Quality Gate se mantuvo aprobado; también se indican 2 Security Hotspots pendientes y ausencia de un valor posterior de cobertura. Este escenario no se presenta como una segunda medición verificable.
 
 ## 2. Información de Cronograma
 
-### 2.1. Actividades e hitos planificados y estado observado
+### Actividades/Hitos planificados pero no completados
 
-El Acta de Constitución indica que las fechas calendario de los hitos fueron estimaciones provisionales, calculadas a partir de un inicio tentativo el 01/09/2026, y que debían confirmarse con el cronograma académico oficial. Por tanto, las fechas siguientes se utilizan como línea de referencia documental y no como una línea base formal aprobada.
-
-| Hito / actividad | Fecha planificada documentada | Resultado / evidencia disponible al 19/11/2026 | Estado |
-|---|---:|---|---|
-| H-01 – Inicio formal del proyecto | 01/09/2026 | Se cuenta con artefactos de inicio y planificación fechados desde agosto y septiembre de 2026. | Evidencia documental disponible. |
-| H-02 – Análisis de requerimientos concluido | 21/09/2026 | Se encuentran documentados requisitos funcionales, no funcionales, usuarios y reglas de negocio. | Documentación disponible; no hay acta de aceptación del hito. |
-| H-03 – Diseño inicial de BD y mockups | 21/09/2026 | Se encuentra documentado el modelo de base de datos y el modelo C4. | Documentación disponible; no hay acta de aceptación del hito. |
-| Sprints 1 y 2 – Base de acceso, flota, conductores, pedidos y clientes | Sprint 1: 14/09/2026–27/09/2026; Sprint 2: 28/09/2026–04/10/2026 | Los documentos de revisión registran ambos sprints cerrados y cinco historias completadas (28 Story Points). | Completado según los informes de sprint. |
-| H-04, H-05 y H-06 – Flota/pedidos, algoritmo inicial y pruebas de rendimiento | 19/10/2026 | El Sprint 3 cerró documentalmente el 23/10/2026 y abordó generación, visualización y reoptimización de rutas. La aceptación individual de HU-06 a HU-08 queda sujeta a evidencias de Jira y pruebas. | Fecha objetivo anterior al cierre documental del Sprint 3; cumplimiento exacto del hito no acreditado. |
-| H-07 – Mapa y visualización implementados | 16/11/2026 | La revisión del Sprint 3 contempla visualización en mapa; la aceptación se remite a evidencias de Jira y pruebas. | Requiere confirmación; no se acredita cierre formal del hito. |
-| H-08 – Dashboard y reportes implementados | 16/11/2026 | En el Sprint 4 se identifican dashboard y servicios de reportes, con validaciones pendientes. | Implementación identificada; aceptación final pendiente. |
-| H-09 – Integración/prueba de datos de tráfico | 16/11/2026 | No se encontró evidencia concluyente de cierre del hito en los documentos de corte. | Pendiente de confirmar. |
-| H-10 – Reoptimización dinámica implementada | 07/12/2026 | La fecha es posterior al corte. HU-08 está incluida en Sprint 3, pero su aceptación final no queda acreditada por la revisión disponible. | Hito futuro respecto al corte; requiere confirmar la línea base y el avance. |
-| H-11 – Pruebas de aceptación concluidas | 07/12/2026 | Persisten validaciones funcionales, E2E, SUS y comprobaciones de HU-09 a HU-11. | En curso / pendiente. |
-| H-12 – Documentación final concluida | 07/12/2026 | Existen documentos de inicio, planificación y sprints; los artefactos de cierre se encuentran en elaboración. | En curso. |
-| H-13 – Presentación final preparada | 07/12/2026 | No se encontró evidencia de una presentación final concluida al corte. | Pendiente. |
-
-### 2.2. Causa raíz de las desviaciones
-
-La documentación permite identificar factores que explican el riesgo de desviación, pero no cuantifica días de retraso por actividad ni confirma una desviación definitiva de todos los hitos:
-
-1. **Validación técnica posterior a la implementación:** en el Sprint 4 se detectó que la existencia de componentes y endpoints no era suficiente para cerrar HU-09, HU-10 y HU-11; se requieren pruebas con datos controlados, permisos y persistencia real.
-2. **Dependencias de integración:** el dashboard, los reportes y la compensación dependen de datos consistentes de pedidos, rutas, indicadores y base de datos. La validación conjunta requiere disponer de un entorno de pruebas con información controlada.
-3. **Evidencia incompleta de aceptación:** las revisiones de los Sprints 3 y 4 señalan que los estados de Jira, resultados de pruebas y evidencias deben vincularse antes de declarar terminadas las historias.
-4. **Calidad y pruebas automatizadas:** fue necesario incorporar y configurar Playwright y ampliar la validación automatizada. La ejecución en Chromium cuenta con resultados parciales, mientras que Firefox y WebKit y las mediciones de rendimiento permanecen pendientes.
-5. **Gestión del trabajo y coordinación:** las retrospectivas previas identifican oportunidades de mejora en la distribución de tareas, comunicación, revisión entre integrantes y registro de evidencias.
-
-Estas causas se consideran factores documentados o inferencias razonables a partir de los pendientes. No se dispone de un análisis cuantitativo de ruta crítica que permita atribuir un número exacto de días a cada causa.
-
-### 2.3. Impacto en próximos hitos o en la ruta crítica
-
-- La aceptación pendiente de HU-09 y HU-10 puede afectar la preparación de los reportes, tableros y demostración final, porque requiere validar datos, permisos y recuperación de archivos.
-- La validación de HU-11 depende de la migración de base de datos y de pruebas de cálculo con datos controlados. Si no se completa oportunamente, puede afectar la demostración de sostenibilidad y compensación.
-- Las pruebas E2E, la evaluación SUS y las evidencias de aceptación son dependencias para el hito de pruebas de aceptación (H-11) y para la documentación final (H-12).
-- La falta de confirmación de HU-06 a HU-08 en Jira impide asegurar que los hitos de mapa, visualización y reoptimización estén formalmente cerrados.
-- La ruta crítica exacta no está cuantificada en los artefactos disponibles. Los impactos descritos son dependencias funcionales y de cierre identificadas, no un cálculo CPM actualizado.
-
-### 2.4. Acciones correctivas o preventivas planificadas
-
-| Acción | Tipo | Propósito / evidencia de cierre |
+| Hito o actividad | Planificación documentada | Resultado registrado / evidencia de cierre |
 |---|---|---|
-| Ejecutar pruebas funcionales de HU-09 con cuentas de los roles autorizados y contrastar los indicadores con consultas SQL de PostgreSQL. | Correctiva | Matriz de resultados, capturas y registro del ambiente y commit evaluados. |
-| Aplicar la migración de Sprint 4 en la base de pruebas y comprobar la generación, persistencia y descarga de cada tipo de reporte de HU-10. | Correctiva | Archivo CSV recuperado, contenido validado y pruebas de permisos. |
-| Ejecutar los casos de cálculo de compensación indicados en la revisión de Sprint 4 en frontend, backend y base de datos. | Correctiva | Resultados comparables para 22, 44, 50, 100, 220 y 500 kg. |
-| Completar y ejecutar la suite E2E; conservar reportes HTML, capturas y trazas. | Correctiva / preventiva | Resumen de pruebas aprobadas, fallidas y omitidas, por navegador. |
-| Ejecutar la validación en Firefox y WebKit y medir TTFB, FCP, LCP y tiempos de API en un entorno identificado. | Preventiva | Reporte reproducible con navegador, fecha, ambiente y número de ejecuciones. |
-| Aplicar el cuestionario SUS a participantes reales y calcular el promedio únicamente con respuestas válidas. | Correctiva | Cuestionarios codificados, matriz de respuestas y cálculo verificable. |
-| Actualizar Jira con el estado real de cada historia y adjuntar criterios, pruebas y evidencias de aceptación. | Preventiva | Historias con trazabilidad entre requisito, implementación y evidencia. |
-| Confirmar con el cronograma académico las fechas oficiales y actualizar hitos, dependencias y responsables. | Preventiva | Cronograma validado y registro de cambios de línea base, si corresponde. |
+| Sprint 1 | 14/09/2026 al 27/09/2026; seis historias y 36 SP. | La Revisión del Sprint registra una historia finalizada y cinco pendientes al cierre. La Retrospectiva indica que el Sprint 1 se desarrolló hasta el 04/10/2026. |
+| Historias pendientes del Sprint 1 | Continuar en el siguiente sprint las cinco historias no finalizadas. | La vista de cierre de Jira muestra las once historias del backlog funcional en estado FINALIZADO. |
+| Épicas funcionales | No se encontró una línea base de fechas aprobada por épica en los documentos revisados. | Las siete épicas aparecen FINALIZADO en Jira. |
+| Cierre documental y evidencias | No se encontró una fecha base individual aprobada para cada documento de cierre. | Los reportes de cierre se encuentran en elaboración y revisión. |
+
+En la captura de Jira se observan además fechas de vencimiento anteriores a la fecha de corte en algunas épicas: ECO-11 muestra vencimiento **03/08/2026** y ECO-19 muestra vencimiento **15/11/2026**. Ambas aparecen finalizadas en la evidencia compartida. Estos datos permiten identificar diferencias entre fechas de vencimiento y fecha de actualización/cierre visible, pero no bastan para calcular el retraso total del proyecto.
+
+### Causa raíz de las desviaciones
+
+La Revisión del Sprint 1 registra que solo una de las seis historias planificadas había finalizado al cierre. La Retrospectiva identifica oportunidades de mejora en la distribución de tareas, la definición de responsabilidades, la comunicación y la organización del proceso. El Registro de Impedimentos aporta evidencia específica:
+
+| Impedimento | Situación documentada | Resolución registrada |
+|---|---|---|
+| IMP-001 | Dificultad para organizar y distribuir tareas; impacto señalado: pequeños retrasos al inicio del sprint. | Reorganización de tareas y asignación de responsabilidades específicas el 17/09/2026. |
+| IMP-002 | Dificultades de coordinación y comunicación del avance. | Actualizaciones periódicas y seguimiento en Jira el 20/09/2026. |
+| IMP-003 | Adaptación inicial al registro y actualización de historias en Jira. | Revisión del flujo de trabajo y continuidad del seguimiento en Jira el 23/09/2026. |
+
+Los tres impedimentos figuran como **Resueltos**. La evidencia respalda que los problemas iniciales estuvieron relacionados con organización, coordinación y adaptación a la herramienta; no permite atribuir toda la variación del proyecto a una sola causa ni cuantificar el efecto individual de cada impedimento.
+
+### Impacto en próximos hitos o en la ruta crítica
+
+La comparación entre el cierre planificado del Sprint 1 (27/09/2026) y la fecha consignada en la retrospectiva (04/10/2026) muestra una diferencia de **7 días calendario**. Además, cinco historias, equivalentes a 31 SP, no estaban finalizadas en la revisión del Sprint 1.
+
+Al corte del 03/12/2026, Jira muestra las once historias y siete épicas en estado FINALIZADO. Por tanto, el pendiente funcional visible en la revisión inicial ya no aparece como pendiente en la evidencia final compartida.
+
+No se dispone de una línea base integrada con fechas planificadas y reales de todas las actividades, relaciones de dependencia ni identificación de ruta crítica. En consecuencia, no es posible determinar cuántos días afectó el desvío a la fecha final del proyecto ni afirmar un impacto cuantificado sobre la ruta crítica.
+
+### Acciones correctivas o preventivas planificadas
+
+A partir de las causas consignadas en la Retrospectiva y el Registro de Impedimentos, se establecen las siguientes acciones de control:
+
+- Definir responsables de cada historia y actividad antes de iniciar el sprint; verificar que la asignación quede registrada en Jira.
+- Distribuir el trabajo considerando la capacidad y disponibilidad de cada integrante.
+- Revisar periódicamente el tablero y actualizar el estado de las historias para detectar bloqueos oportunamente.
+- Mantener acuerdos de comunicación y reportes de avance entre integrantes.
+- Revisar dependencias entre historias antes de comprometerlas en una iteración.
+- Registrar fechas planificadas, fechas reales y cambios aprobados para poder medir desviaciones y evaluar su efecto sobre los hitos.
+
+Como observación de supervisión, las capturas de Jira muestran algunas historias finalizadas sin persona asignada (ECO-4, ECO-5 y ECO-6). Aunque su estado figura como FINALIZADO, se recomienda completar o verificar la asignación histórica de responsables para mantener la trazabilidad del trabajo realizado.
 
 ## 3. Información de Costos
 
-### 3.1. Fondos ejecutados en este periodo
+### Fondos ejecutados en este periodo
 
-El presupuesto de planificación disponible presenta los siguientes importes:
+El documento **04 Presupuesto del proyecto V_1_0_0** establece un subtotal presupuestado de **USD 14,237.00**. Este importe se mantiene como cifra base de referencia del proyecto y corresponde a la suma de recursos humanos, licenciamiento e infraestructura. La reserva de contingencia se registra por separado.
 
-| Categoría | Presupuesto estimado (USD) |
+| Categoría | Presupuesto base |
 |---|---:|
-| Recursos humanos (CAPEX) | 14,076.00 |
-| Licenciamiento y herramientas | 66.00 |
-| Infraestructura cloud y servicios (OPEX) | 95.00 |
-| **Subtotal del proyecto** | **14,237.00** |
-| Reserva de contingencia (12 %) | 1,708.44 |
-| **Presupuesto total estimado** | **15,945.44** |
+| Recursos humanos (CAPEX) | USD 14,076.00 |
+| Licenciamiento de software | USD 66.00 |
+| Infraestructura cloud y servicios (OPEX) | USD 95.00 |
+| **Subtotal / presupuesto base de referencia** | **USD 14,237.00** |
+| Reserva de contingencia (12 % del subtotal) | USD 1,708.44 |
+| **Presupuesto estimado incluyendo contingencia** | **USD 15,945.44** |
 
-**Fondos ejecutados en el periodo:** no determinables con la información disponible. El repositorio contiene una estimación presupuestaria por roles, horas, herramientas e infraestructura, pero no presenta facturas, partes de horas, registros de consumo cloud ni un reporte de ejecución real por sprint. Por ello, no se informa un gasto real de USD 0.00 ni se calcula una variación monetaria.
+La documentación revisada no contiene un consolidado de horas reales por rol, comprobantes de pago, facturas, consumos reales de nube ni registro del uso de la contingencia. Por ello, **el costo efectivamente ejecutado no está acreditado en los documentos disponibles** y no corresponde presentar USD 14,237.00 como gasto real.
 
-### 3.2. Causa raíz de la variación (mano de obra, materiales o estimaciones)
+### Causa raíz de la variación (mano de obra, materiales o estimaciones)
 
-No es posible establecer una causa raíz de variación real porque no se dispone de costos ejecutados comparables con el presupuesto. La estimación asigna la mayor parte del costo a recursos humanos (660 horas planificadas y USD 14,076.00), mientras que licencias y herramientas representan USD 66.00 e infraestructura USD 95.00. No se proporcionaron partes de horas por integrante, cambios de tarifa, consumos efectivos ni comprobantes que permitan verificar esas estimaciones.
+No es posible determinar una variación de costo ni su causa raíz porque no se dispone de datos de ejecución comparables con el presupuesto base. El documento presupuestario define horas y tarifas estimadas por rol y costos estimados de licencias e infraestructura; no constituye un registro de horas trabajadas o pagos realizados.
 
-### 3.3. Impacto en el presupuesto general o reserva de contingencia
+### Impacto en el presupuesto general o reserva de contingencia
 
-- El presupuesto total estimado de referencia es USD 15,945.44, con una reserva de contingencia de USD 1,708.44.
-- No se puede determinar el saldo disponible ni el porcentaje consumido de la reserva sin información de gastos reales y autorizaciones de uso.
-- No existe evidencia suficiente para afirmar que el proyecto se encuentre por debajo, dentro o por encima del presupuesto.
-- La necesidad de completar pruebas, validaciones y documentación puede requerir esfuerzo adicional; sin partes de horas ni estimaciones actualizadas no corresponde convertir ese esfuerzo en un costo monetario.
+- El subtotal base de referencia se mantiene en **USD 14,237.00**.
+- La reserva de contingencia presupuestada es **USD 1,708.44**.
+- El presupuesto estimado incluyendo la reserva asciende a **USD 15,945.44**.
+- No existe evidencia suficiente para afirmar que la reserva haya sido utilizada, que exista ahorro o que se haya producido un sobrecosto.
+- La variación entre presupuesto y costo real queda **no calculable** hasta contar con registros de ejecución.
 
-### 3.4. Acciones correctivas o preventivas planificadas
+### Acciones correctivas o preventivas planificadas
 
-1. Registrar las horas reales dedicadas por rol y por sprint, diferenciando desarrollo, pruebas, correcciones y gestión.
-2. Consolidar comprobantes y consumos reales de licencias, servicios cloud, dominio e infraestructura.
-3. Comparar los costos reales con los importes presupuestados por categoría y documentar las causas de cualquier diferencia.
-4. Registrar cualquier uso de la reserva de contingencia con motivo, importe, aprobación y saldo actualizado.
-5. Actualizar la proyección de costo al cierre cuando se conozcan las horas y recursos pendientes.
+- Consolidar las horas efectivamente trabajadas por rol y compararlas con las horas presupuestadas.
+- Registrar los gastos efectivamente incurridos en licencias, infraestructura y servicios.
+- Documentar cualquier uso de la reserva de contingencia con fecha, motivo e importe.
+- Mantener separados el presupuesto base de USD 14,237.00, la reserva de USD 1,708.44 y el costo real ejecutado.
+- No reportar ahorro, sobrecosto ni porcentaje de ejecución financiera sin comprobantes o registros verificables.
 
 ## 4. Proyección (Look Ahead)
 
-### 4.1. Logros / entregables planificados para el próximo periodo
+### Logros/Entregables planificados para el próximo periodo
 
-| Entregable o actividad | Resultado esperado | Dependencia / criterio de finalización |
+En la vista de Jira compartida al corte, las siete épicas y las once historias funcionales aparecen finalizadas. No se identifican historias funcionales pendientes dentro del conjunto mostrado. Las actividades que requieren continuidad corresponden al cierre y a la consolidación de evidencias:
+
+| Actividad de cierre | Situación al corte | Resultado requerido |
 |---|---|---|
-| Validación integral de HU-09 – Dashboard | Indicadores consistentes con los datos almacenados y acceso correcto según rol. | Pruebas con cuentas autorizadas y contraste de API con PostgreSQL. |
-| Cierre verificable de HU-10 – Reportes | Generación, persistencia y descarga de CSV con contenido correcto. | Aplicar migración en base de pruebas; verificar tipos, permisos y archivo descargado. |
-| Cierre verificable de HU-11 – Compensación | Cálculos y planes registrados correctamente. | Ejecutar los casos de prueba documentados y contrastar frontend, backend y base de datos. |
-| Cierre de pruebas E2E | Suite ampliada y resultados conservados como evidencia. | Ejecutar los flujos críticos; completar validación de navegadores configurados. |
-| Evaluación SUS | Resultado cuantitativo de usabilidad basado en participantes reales. | Aplicar los 10 ítems y conservar respuestas originales codificadas. |
-| Confirmación de HU-06, HU-07 y HU-08 | Estado de aceptación coherente con implementación, pruebas y Jira. | Verificar tickets y adjuntar evidencias por historia. |
-| Documentación y preparación del cierre | Reportes de cierre, trazabilidad y presentación final. | Consolidar datos validados y enlazar los artefactos desde el README. |
+| Revisión de los reportes de estado y variación | En preparación/revisión | Documentos consistentes con la plantilla y respaldados por evidencia. |
+| Consolidación de ejecución financiera | No se encontró un consolidado de costos reales | Registro de horas y gastos reales, o declaración expresa de que no se dispone de ellos. |
+| Consolidación de verificación funcional | Jira muestra historias finalizadas; no se adjunta matriz consolidada de pruebas por criterio | Matriz de criterios de aceptación y evidencias de prueba, si fueron ejecutadas. |
+| Trazabilidad de responsables | Algunas historias finalizadas aparecen sin persona asignada en las capturas | Verificación de la asignación y del historial de responsables. |
 
-### 4.2. Costos planificados para el próximo periodo
+### Costos planificados para el próximo periodo
 
-No se encontró una estimación desglosada de costos para el siguiente periodo. El presupuesto general disponible es una estimación inicial y no contiene una distribución por sprint ni un pronóstico actualizado de horas pendientes. Los costos del próximo periodo deberán calcularse después de estimar el esfuerzo restante por rol y confirmar los recursos de pruebas e infraestructura necesarios. No se asignan importes supuestos.
+No se identificó una estimación específica de costos para las actividades de cierre indicadas. El presupuesto de USD 14,237.00 corresponde al presupuesto base del proyecto y no debe reutilizarse como costo pendiente del periodo siguiente. No se asignan importes adicionales ni se presume consumo de contingencia sin respaldo documental.
 
 ## 5. Riesgos, Incidentes y Comentarios
 
-### 5.1. Riesgos relevantes para el cierre
+### Nuevos riesgos identificados
 
-| Riesgo | Referencia / situación | Respuesta o seguimiento requerido |
+| Riesgo identificado durante la revisión de cierre | Evidencia y posible efecto | Acción recomendada |
 |---|---|---|
-| Precisión y disponibilidad de datos de tráfico | RSK-03, severidad alta en el registro inicial. La cobertura de datos de tráfico en tiempo real puede afectar la calidad de las rutas. | Verificar fuentes disponibles y conservar un mecanismo alternativo con tiempos históricos o carga manual, según el diseño del proyecto. |
-| Convergencia y rendimiento del algoritmo | RSK-04, severidad alta. El algoritmo debe respetar el límite de ejecución definido en los requisitos no funcionales. | Ejecutar pruebas de carga y registrar tiempos y validez de las soluciones con escenarios controlados. |
-| Calidad de direcciones y coordenadas | RSK-05. Direcciones incompletas o coordenadas incorrectas pueden generar rutas imprecisas. | Validar referencias y coordenadas antes de generar rutas y documentar las correcciones. |
-| Seguridad y protección de datos | RSK-06 y RSK-07. El proyecto maneja datos de clientes y conductores y debe conservar autenticación, autorización y controles de seguridad. | Revisar permisos en backend, análisis de seguridad y evidencia de pruebas antes del cierre. |
-| Retrasos por dependencias entre iteraciones | RSK-09. La integración de mapa, dashboard, reportes y pruebas depende de módulos y datos previos. | Dar seguimiento a dependencias, responsables y fechas; priorizar las validaciones que condicionan la aceptación. |
-| Usabilidad y adopción | RSK-10. La aceptación de la interfaz requiere evaluación con usuarios reales. | Aplicar SUS y registrar observaciones verificables; no asignar un puntaje sin respuestas. |
-| Sobrecostos y consumo de recursos | RSK-08 y RSK-14. No hay ejecución real de costos que permita conocer la exposición actual. | Registrar horas y consumos reales y compararlos con el presupuesto y la reserva. |
+| Falta de consolidado de costos reales | El presupuesto contiene estimaciones, pero no horas ni gastos ejecutados. Impide calcular la variación financiera. | Consolidar registros de horas, pagos y consumos o dejar constancia de su inexistencia. |
+| Trazabilidad incompleta de fechas y dependencias | No se dispone de una línea base integrada ni de una ruta crítica documentada. | Mantener cronograma con fechas base, fechas reales y dependencias. |
+| Evidencia de pruebas funcionales no consolidada | Las historias figuran finalizadas, pero no se adjunta una matriz de ejecución por criterio de aceptación. | Vincular cada criterio con su prueba y resultado verificable. |
+| Asignación incompleta en Jira | ECO-4, ECO-5 y ECO-6 aparecen finalizadas sin persona asignada en las capturas. | Verificar el historial y completar la trazabilidad de responsables cuando corresponda. |
+| Diferencias entre fechas de vencimiento y actualización | ECO-11 y ECO-19 muestran vencimientos anteriores a la fecha de corte y estados finalizados. | Revisar el historial de fechas y documentar el cierre real de cada épica. |
 
-Los riesgos anteriores provienen del registro de riesgos de planificación y de las brechas identificadas en las revisiones de sprint. Su estado residual y la efectividad de las respuestas deben actualizarse en el registro correspondiente; no se les asigna una probabilidad residual no documentada.
+### Nuevos incidentes (Issues) surgidos
 
-### 5.2. Incidentes e impedimentos
+En las evidencias de Jira compartidas para el cierre no se observa un registro de nuevos incidentes abiertos. El Registro de Impedimentos documenta tres impedimentos del Sprint 1 (IMP-001, IMP-002 e IMP-003), todos con estado **Resuelto** y fechas de resolución entre el 17/09/2026 y el 23/09/2026. No se agregan incidentes no documentados.
 
-- El registro de impedimentos del Sprint 2 indica que no se registraron impedimentos para ese sprint en la información disponible.
-- El Sprint 1 documenta dificultades iniciales de organización y coordinación, atendidas mediante redistribución de tareas y asignación de responsabilidades. Estas observaciones corresponden a impedimentos de gestión de aquel periodo, no a incidentes técnicos vigentes confirmados al corte.
-- Para los Sprints 3 y 4, los documentos consultados describen pendientes de validación y trazabilidad, pero no presentan un registro consolidado de incidentes abiertos con identificador, fecha, responsable y estado. Por ello, no se afirma que existan cero incidentes; se deja constancia de que falta consolidar esa información.
+### Comentarios relevantes
 
-### 5.3. Comentarios relevantes
+La revisión de Jira ayuda de manera explícita el estado final de las siete épicas y once historias de usuario: todas aparecen como **FINALIZADO**, con resolución **Listo**.
 
-1. La revisión de Sprint 4 establece que la existencia de código fuente no equivale a aceptación de una historia. El cierre debe sustentarse en pruebas funcionales, permisos, datos controlados y evidencias.
-2. La evaluación SUS está preparada metodológicamente, pero no cuenta con cuestionarios respondidos. El resultado cuantitativo permanece pendiente.
-3. El reporte de calidad de código del Sprint 3 identifica expresamente como simulada la segunda evaluación de SonarQube. Esa sección no debe presentarse como medición real.
-4. Las fechas del Acta de Constitución son provisionales. Se debe contrastarlas con el cronograma académico oficial antes de afirmar retrasos contractuales o modificar la línea base.
-5. El corte de este reporte se fija en el 19/11/2026 porque es la fecha de revisión documental consignada en los artefactos del Sprint 4 disponibles en el repositorio.
-
----
-
-## Conclusión del estado del proyecto
-
-EcoLima presenta avances importantes en la construcción de su solución logística: los Sprints 1 y 2 registran cinco historias completadas (28 Story Points), y el repositorio incorpora funcionalidades y servicios correspondientes a rutas, indicadores, reportes y compensación ambiental. También se dispone de una estructura técnica separada para frontend, backend y base de datos, documentación de calidad y una configuración inicial de pruebas automatizadas.
-
-Sin embargo, al 19 de noviembre de 2026 no existe evidencia suficiente para declarar cerrado el alcance completo. La aceptación definitiva de HU-06 a HU-11 requiere confirmar estados en Jira y completar las validaciones señaladas; tampoco se cuenta con costos reales ejecutados, medición SUS, resultados completos de pruebas multi navegador ni confirmación formal de todos los hitos. El proyecto debe mantener el estado **En ejecución**, priorizando la validación funcional, la trazabilidad de evidencias, la actualización del cronograma y el registro de costos antes de emitir el reporte final de cierre.
-
----
-
-**Control de versión**
-
-| Versión | Fecha | Descripción |
-|---|---|---|
-| 1.0.0 | 19/11/2026 | Elaboración inicial del reporte de estado con base en los artefactos de planificación, revisiones de sprint y evidencias técnicas disponibles en el repositorio. |
+**Versión del documento:** 1.0.0
